@@ -31,3 +31,9 @@ desktop.ini
 
 # Local backups created by the app itself
 *.bak
+
+# Personal scratch notes
+NOTES.md
+
+# Claude Code local settings (machine-specific)
+.claude/
